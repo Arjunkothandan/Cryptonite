@@ -1,0 +1,21 @@
+{
+  "name": "cryptonite-workshop",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Cryptonite: Build, Break & Lock — Interactive workshop web app on SHA-256 hashing, certificate integrity, blockchain records, and access control.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "test:core": "node --test tests/core.test.js",
+    "compile:contracts": "npx hardhat compile",
+    "test:contracts": "npx hardhat test"
+  },
+  "dependencies": {
+    "ethers": "^6.13.5"
+  },
+  "devDependencies": {
+    "vite": "^6.0.7"
+  }
+}

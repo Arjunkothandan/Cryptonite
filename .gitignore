@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+cache/
+artifacts/
+
+# Environment & secrets — NEVER commit private keys
+.env
+.env.local
+.env.*.local
+*.key
+*.pem
+
+# Logs & OS files
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
